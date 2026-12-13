@@ -37,7 +37,7 @@ Page 2: Exception Details (every exception with its age and suggested action)
 ![Page 2](page2_exception_details.png)
 
 Page 3: Transaction Analysis (2,448 customers, 5,060 bank transactions, Rs 45.7M; trends by month, city, customer type, age group and investment type; dynamic insight cards in DAX)
-![Page 3](Transaction Analysis.png)
+![Page 3]Transaction Analysis.png
 
 ## Repository contents
 - Bank_vs_ledger_reconciliation_model.ipynb: Python notebook (data generation, cleaning, matching, report, validation)
